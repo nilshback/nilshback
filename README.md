@@ -1,4 +1,4 @@
-## Nils' Files
+# Nils' Files
 
 I'm a 17-year-old software engineer based in Germany.
 My daily work revolves around automation, AI integration,
@@ -8,14 +8,14 @@ I've been passionate about software engineering from a young
 age and am continuously expanding my expertise with the
 assistance of frontier AI models.
 
-# Featured Project as of 12.10.2026
+### Featured Project as of 12.10.2026
 My largest publicly available project is
 [self-driving-car](https://github.com/nilshback/self-driving-car),
 a fully functional Python racing game in which a configurable
 number of AI-controlled cars and statistics, that evolve over successive training iterations
 to navigate and complete a racetrack using the genetic algorithm.
 
-
+## Programming Languages
 I'm comfortable working with the following programming languages:
 
 <p align="left">
