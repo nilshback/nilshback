@@ -1,4 +1,13 @@
-## Hi there 👋
+## It's Nils! 🍯
+
+## Languages & Technologies
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="48" alt="Java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=rust" width="48" alt="Rust" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/json/json-original.svg" width="48" alt="JSON" />
+  <img src="https://cdn.simpleicons.org/luau/00A2FF" width="48" alt="Luau" />
+</p>
 
 <!--
 **nilshback/Nilshback** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
