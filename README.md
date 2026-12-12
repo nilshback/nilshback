@@ -1,15 +1,28 @@
-## Nils' h Back
+## Nils' Files
 
-I'm a Software Engineer based in Germany. Automation, the implemention of AI, basic iOS application(s) and websites is what I work on a daily bases. Since I was young I was determined to pursue my career in this expertise and now I'm actively expanding it with the guidance and assistance of the top frontier models.
+I'm a 17-year-old software engineer based in Germany.
+My daily work revolves around automation, AI integration,
+iOS application development, and web development.
 
+I've been passionate about software engineering from a young
+age and am continuously expanding my expertise with the
+assistance of frontier AI models.
 
-My largest project publically available at the moment is https://github.com/nilshback/self-driving-car it is a fully functional Python racing game in which an adjustable amount of AI cars constantly train to become better at a racetrack and finish it. I was able to create it using the genetic algorithm.
+## Featured Project
 
-I'm coding almost fluently in all of the languages list below
+My largest publicly available project is
+[Self-Driving Car](https://github.com/nilshback/self-driving-car),
+a fully functional Python racing game in which a configurable
+number of AI-controlled cars evolve over successive generations
+to navigate and complete a racetrack using a genetic algorithm.
+
+## Programming Languages
+
+I'm comfortable working with the following programming languages:
+
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="48" alt="Java" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" alt="Python" />
   <img src="https://skillicons.dev/icons?i=rust" width="48" alt="Rust" />
   <img src="https://cdn.simpleicons.org/luau/00A2FF" width="48" alt="Luau" />
 </p>
-
