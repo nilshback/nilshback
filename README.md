@@ -8,7 +8,7 @@ I've been passionate about software engineering from a young
 age and am continuously expanding my expertise with the
 assistance of frontier AI models.
 
-**Featured Project as of 12.10.2026**
+# Featured Project as of 12.10.2026
 My largest publicly available project is
 [self-driving-car](https://github.com/nilshback/self-driving-car),
 a fully functional Python racing game in which a configurable
